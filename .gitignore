@@ -1,0 +1,33 @@
+# Segredos e configuracao local
+.env
+.env.*
+!.env.example
+
+# Dados gerados em runtime
+devices.json
+data/
+logs/
+*.log
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Editores e SO
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
